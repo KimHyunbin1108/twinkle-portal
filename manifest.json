@@ -1,0 +1,16 @@
+{
+  "name": "Twinkle 초등부 포털",
+  "short_name": "Twinkle",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#fefce8",
+  "theme_color": "#fefce8",
+  "icons": [
+    {
+      "src": "./icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
