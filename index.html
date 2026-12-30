@@ -33,6 +33,7 @@
       padding: 20px;
     }
     img { width: 88px; height: 88px; border-radius: 20px; box-shadow: 0 6px 18px rgba(82,68,17,0.12); }
+    .sub { font-size: 0.92rem; color: #6e6547; line-height: 1.5; }
     a {
       display: inline-block;
       margin-top: 8px;
@@ -47,15 +48,16 @@
 </head>
 <body>
   <img src="./icon-512.png" alt="Twinkle">
-  <div>Twinkle 초등부 포털로 이동 중입니다...</div>
+  <div><strong>Twinkle 초등부 포털</strong>로 이동 중입니다...</div>
+  <div class="sub">잠시 후 자동으로 열립니다.<br>홈 화면에 추가하려면 지금 추가해 주세요.</div>
   <a id="goLink" href="https://script.google.com/macros/s/AKfycby2gwi3H_ilpfrdc1HXYtO7V_YoZ8CMV5oQxSA4FYSg8mJZkccCctL9gkcguF-AcNV7EQ/exec">바로 열기</a>
 
   <script>
     var TARGET = "https://script.google.com/macros/s/AKfycby2gwi3H_ilpfrdc1HXYtO7V_YoZ8CMV5oQxSA4FYSg8mJZkccCctL9gkcguF-AcNV7EQ/exec";
-    // 2.5초 뒤 자동 이동 (홈 화면 추가 누를 시간 확보)
+    // 10초 뒤 자동 이동 (홈 화면 추가 누를 시간 충분히 확보)
     setTimeout(function() {
       window.location.replace(TARGET);
-    }, 2500);
+    }, 10000);
   </script>
 </body>
 </html>
