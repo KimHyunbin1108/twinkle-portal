@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Twinkle 초등부 포털</title>
+
+  <!-- iOS(Safari) 홈 화면 아이콘 -->
+  <link rel="apple-touch-icon" sizes="180x180" href="./icon-180.png">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-title" content="Twinkle">
+
+  <!-- Android(Chrome) 홈 화면 아이콘 -->
+  <link rel="manifest" href="./manifest.json">
+  <meta name="theme-color" content="#fefce8">
+
+  <!-- 브라우저 탭 아이콘 -->
+  <link rel="icon" type="image/png" href="./icon-512.png">
+
+  <style>
+    body {
+      margin: 0;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 14px;
+      background: #fefce8;
+      color: #292516;
+      font-family: -apple-system, BlinkMacSystemFont, "Pretendard", sans-serif;
+      text-align: center;
+      padding: 20px;
+    }
+    img { width: 88px; height: 88px; border-radius: 20px; box-shadow: 0 6px 18px rgba(82,68,17,0.12); }
+    a {
+      display: inline-block;
+      margin-top: 8px;
+      padding: 12px 22px;
+      border-radius: 12px;
+      background: #ca8a04;
+      color: #fff;
+      font-weight: 700;
+      text-decoration: none;
+    }
+  </style>
+</head>
+<body>
+  <img src="./icon-512.png" alt="Twinkle">
+  <div>Twinkle 초등부 포털로 이동 중입니다...</div>
+  <a id="goLink" href="https://script.google.com/macros/s/AKfycby2gwi3H_ilpfrdc1HXYtO7V_YoZ8CMV5oQxSA4FYSg8mJZkccCctL9gkcguF-AcNV7EQ/exec">바로 열기</a>
+
+  <script>
+    var TARGET = "https://script.google.com/macros/s/AKfycby2gwi3H_ilpfrdc1HXYtO7V_YoZ8CMV5oQxSA4FYSg8mJZkccCctL9gkcguF-AcNV7EQ/exec";
+    setTimeout(function() {
+      window.location.replace(TARGET);
+    }, 150);
+  </script>
+</body>
+</html>
